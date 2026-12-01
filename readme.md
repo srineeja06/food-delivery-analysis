@@ -3,13 +3,14 @@
 An end-to-end data analysis of 15,000 food delivery orders covering **order trends, delivery times, cancellations and customer ratings**, using **Python** and **SQL**.
 
 ## Tools
-Python (pandas, matplotlib, seaborn), SQL (SQLite), Jupyter Notebook
+Python (pandas, matplotlib, seaborn), SQL (SQLite), Power BI, Jupyter Notebook
 
 
 ## Project structure
 - `notebooks/analysis.ipynb`: data checks, SQL analysis, charts and insights
 - `sql/queries.sql`: all SQL queries used
 - `images/`: charts
+- `images/dashboard.png`: Power BI dashboard screenshot
 
 ## How to run
 1. Download the dataset from the Kaggle link above and place the CSV in a `data/` folder.
@@ -25,9 +26,14 @@ Python (pandas, matplotlib, seaborn), SQL (SQLite), Jupyter Notebook
 ## Key findings
 1. **Demand is evenly spread** across hours and months, with no clear peaks.
 2. **Distance drives delivery time:** 56 min for 0-10 km up to 131 min for 30-40 km (about 25 extra minutes per 10 km).
-3. **Traffic and weather drive cancellations:** the rate rises from 10.6% to 16.3% across traffic levels and from 10.3% to 17.4% across weather severity levels (overall 13.35%).
+3. **Traffic and weather drive cancellations:** the rate rises from about 10% in the lowest group to 16-17% in the highest group for both factors (overall 13.35%).
 4. **Delays are costly:** delayed orders are refunded 12.6% of the time vs 3.2% for on-time orders.
 5. **Ratings don't depend on delivery speed** (about 3.99 for both on-time and delayed orders).
+
+## Dashboard
+![Power BI Dashboard](images/dashboard.png)
+
+An interactive one-page dashboard built in Power BI with DAX measures (total orders, cancellation rate, average delivery time, refund rate) and filters for city tier and month. The `.pbix` file is not included because it embeds the Kaggle dataset.
 
 ## Charts
 ![Orders by hour](images/orders_by_hour.png)
